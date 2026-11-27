@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Theme Colors -->
+    <color name="primary">#4F46E5</color>
+    <color name="primary_dark">#3730A3</color>
+    <color name="primary_light">#EEF2FF</color>
+
+    <!-- Accent Colors -->
+    <color name="steps_orange">#FF6B6B</color>
+    <color name="steps_bg">#FFF0F0</color>
+
+    <color name="calories_amber">#F59E0B</color>
+    <color name="calories_bg">#FEF3C7</color>
+
+    <color name="water_blue">#0EA5E9</color>
+    <color name="water_bg">#E0F2FE</color>
+
+    <color name="weight_green">#10B981</color>
+    <color name="weight_bg">#ECFDF5</color>
+
+    <!-- Text & Neutral Colors -->
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="bg_main">#F9FAFB</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="danger">#EF4444</color>
+</resources>
